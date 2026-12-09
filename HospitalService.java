@@ -53,9 +53,4 @@ public class HospitalService {
     public Optional<Patient> findPatient(int id) {
         return Optional.ofNullable(patients.get(id));
     }
-    public void filterDoctors() {
-        doctors.stream()
-                .filter(d -> d.fee() > 600)
-                .forEach(printDoctor);
-    }
 }
