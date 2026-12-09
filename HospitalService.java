@@ -58,12 +58,4 @@ public class HospitalService {
                 .filter(d -> d.fee() > 600)
                 .forEach(printDoctor);
     }
-    public void sortDoctors() {
-
-        Function<Doctor, Double> getFee = Doctor::fee;
-
-        doctors.stream()
-                .sorted(Comparator.comparing(getFee))
-                .forEach(printDoctor);
-    }
 }
