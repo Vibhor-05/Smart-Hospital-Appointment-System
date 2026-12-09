@@ -22,11 +22,10 @@ public class Main {
                     2. Search Doctor By Specialization
                     3. Search Patient By ID
                     4. Filter Doctors With Fees Above 600
-                    5. Sort Doctors By Consultation Fee
-                    6. Book Appointment
-                    7. Display All Appointments
-                    8. Search Appointment By ID
-                    9. Exit
+                    5. Book Appointment
+                    6. Display All Appointments
+                    7. Search Appointment By ID
+                    8. Exit
                     """);
 
             System.out.print("Enter Your Choice: ");
@@ -57,8 +56,7 @@ public class Main {
                         );
                     }
                     case 4 -> hospital.filterDoctors();
-                    case 5 -> hospital.sortDoctors();
-                    case 6 -> {
+                    case 5 -> {
                         System.out.println("\n===== BOOK APPOINTMENT =====");
                         System.out.print("Enter Patient ID: ");
                         int patientId = Integer.parseInt(
@@ -91,8 +89,8 @@ public class Main {
                         };
                         System.out.println(message);
                     }
-                    case 7 -> service.displayAppointments();
-                    case 8 -> {
+                    case 6 -> service.displayAppointments();
+                    case 7 -> {
                         System.out.print("Enter Appointment ID: ");
                         int id = Integer.parseInt(sc.nextLine().strip());
                         service.findAppointment(id).ifPresentOrElse(
@@ -100,7 +98,7 @@ public class Main {
                                 () -> System.out.println("Appointment not found.")
                         );
                     }
-                    case 9 -> {
+                    case 8 -> {
                         System.out.println("Thank you! Exiting...");
                         sc.close();
                         return;
