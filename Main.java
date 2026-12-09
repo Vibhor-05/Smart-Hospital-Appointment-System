@@ -21,11 +21,10 @@ public class Main {
                     1. Display All Doctors
                     2. Search Doctor By Specialization
                     3. Search Patient By ID
-                    4. Filter Doctors With Fees Above 600
-                    5. Book Appointment
-                    6. Display All Appointments
-                    7. Search Appointment By ID
-                    8. Exit
+                    4. Book Appointment
+                    5. Display All Appointments
+                    6. Search Appointment By ID
+                    7. Exit
                     """);
 
             System.out.print("Enter Your Choice: ");
@@ -55,7 +54,6 @@ public class Main {
                                 () -> System.out.println("Patient not found.")
                         );
                     }
-                    case 4 -> hospital.filterDoctors();
                     case 5 -> {
                         System.out.println("\n===== BOOK APPOINTMENT =====");
                         System.out.print("Enter Patient ID: ");
